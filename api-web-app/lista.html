@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Listado de Países - Examen Tecnologías Web</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar-container">
+            <div class="nav-logo">
+                <a href="index.html">
+                    <img src="img/paisaje01.png" alt="Logo" class="logo-circular">
+                    <span>Explorador</span>
+                </a>
+            </div>
+
+            <div class="nav-search-center">
+                <input type="text" id="buscador" placeholder="¿A qué país quieres viajar?">
+            </div>
+
+            <ul class="nav-menu">
+                <li><a href="index.html">Inicio</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="listado-seccion">
+            <h1>Explora las Naciones</h1>
+            <p>Selecciona un país para ver su información detallada.</p>
+
+            <div id="loader" class="spinner"></div>
+
+            <div id="paises-container" class="grid-container"></div>
+            
+            <div id="error-message" class="error-hidden">
+                <p>Hubo un problema al cargar los datos. Por favor, intenta de nuevo.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 - Adriana - Ingeniería de Sistemas UCB</p>
+    </footer>
+
+    <script src="js/api.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>

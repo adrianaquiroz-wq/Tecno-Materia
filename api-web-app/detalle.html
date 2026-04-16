@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detalle del País - Tecnologías Web</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+    <header>
+    <nav class="navbar-container">
+        <div class="nav-logo">
+            <a href="index.html">
+                <img src="img/paisaje01.png" alt="Logo" class="logo-circular">
+                <span>Explorador</span>
+            </a>
+        </div>
+
+        <ul class="nav-menu">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="lista.html">Lista de Países</a></li>
+        </ul>
+    </nav>
+</header>
+
+    <main>
+        <section id="detalle-pais">
+            
+
+            <div id="loader-detalle" class="spinner"></div>
+
+            <div id="info-pais-container"></div>
+
+            <div id="error-detalle" class="error-hidden">
+                <p>No se pudo cargar la información de este país.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 - Adriana - Ingeniería de Sistemas UCB</p>
+    </footer>
+
+    <script src="js/api.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>

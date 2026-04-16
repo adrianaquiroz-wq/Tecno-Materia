@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Cambio de mmoneda</title>
+    <style>
+        p {
+            color: rgb(255, 255, 255);
+            background-color: blueviolet;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Tipo de cambio de Bolviianos a Dolares</h1>
+
+    <p>Al ingreser el monto en bolivianos se hará con el tipo de 
+        cambio a 6.97, por favor acepte pq es el cambio original
+    </p>
+    <br><br>
+    <label>Ingrese el monto en bolivianos</label>
+    <input type="number" id="bolivianitos">
+
+    <br><br>
+    <button onclick="tipo_cambio()">Convertir</button>
+
+    <p>
+        El monto de: <span id="monto_original">0</span> bolvianos en 
+        dolares es de <span id="monto_nuevo">0</span>
+    </p>
+
+    <script src="cambio.js"></script>
+    
+</body>
+</html>
